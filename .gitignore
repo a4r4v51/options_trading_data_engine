@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# secrets
+credentials.json
+token.json
+token.pickle
+
+
+# OS junk
+.DS_Store
+Thumbs.db
